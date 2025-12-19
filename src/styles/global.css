@@ -1,0 +1,8 @@
+/* Aqui iran las variables globales que se definirán cuando tenga la estructura completa del diseño del portfolio */
+
+ /* WELCOME TEXT  */
+
+ .welcome-title {
+    font-family: 'Times New Roman';
+    font-size: 5rem
+ }
