@@ -1,8 +1,48 @@
-/* Aqui iran las variables globales que se definirán cuando tenga la estructura completa del diseño del portfolio */
+/* IMPORTACIONES */
+@import url('https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&display=swap');
 
- /* WELCOME TEXT  */
+/* ESTILOS GLOBALES */
+:root {
+    --font-primary: "Baskervville", serif;
+}
 
- .welcome-title {
-    font-family: 'Times New Roman';
-    font-size: 5rem
- }
+/* ESTILOS DEL BODY  */
+body {
+    background-color: #ffffff;
+    color: #000000;
+    margin: 0;
+    padding: 2.5rem;
+}
+
+/* WELCOME TEXT */
+.welcome-text-container {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 17.5rem;
+    padding-right: 11rem;
+}
+
+.welcome-title {
+    font-family: var(--font-primary);
+    font-size: 6rem;
+    font-weight: 450;
+    margin: 0;
+    line-height: 1;
+}
+
+/* .welcome-subtitle {
+    display: block;
+    font-family: var(--font-primary);
+    font-style: italic;
+    font-size: 1.3rem;
+    margin-top: 1.2rem;
+    opacity: 0.8;
+} */
+
+.welcome-description {
+    font-family: var(--font-primary);
+    font-style: italic;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    opacity: 0.8;
+}
